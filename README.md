@@ -67,6 +67,36 @@ cd media-downloader
 pipx install .
 ```
 
+### Install from a release ZIP
+
+1. Install FFmpeg, pipx and unzip. On APT-based Linux:
+
+   ```bash
+   sudo apt update
+   sudo apt install -y ffmpeg pipx python3-venv unzip
+   pipx ensurepath          # then open a new terminal
+   ```
+
+2. Open the repository's **Releases** page and download **Source code (zip)** from the latest release.
+
+3. Unzip it and install:
+
+   ```bash
+   cd ~/Downloads
+   unzip media-downloader-2.1.0.zip
+   cd media-downloader-2.1.0
+   pipx install .
+   ```
+
+4. Check the installation:
+
+   ```bash
+   media-downloader --version
+   media-downloader --help
+   ```
+
+The ZIP and folder names depend on the repository name and release tag, so use the names of the file you downloaded.
+
 Check the installation:
 
 ```bash
