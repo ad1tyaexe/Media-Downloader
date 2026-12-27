@@ -62,7 +62,7 @@ pipx ensurepath          # then open a new terminal
 Clone or unpack the project, then install it:
 
 ```bash
-git clone <repository-url> media-downloader
+git clone https://github.com/ad1tyaexe/Media-Downloader.git
 cd media-downloader
 pipx install .
 ```
