@@ -10,6 +10,7 @@ A terminal media downloader and converter for Linux, built on [yt-dlp](https://g
 ## Table of Contents
 
 - [Features](#features)
+- [Supported Websites](#supported-websites)
 - [Requirements](#requirements)
 - [Installation](#installation)
 - [Quick Start](#quick-start)
@@ -39,6 +40,40 @@ A terminal media downloader and converter for Linux, built on [yt-dlp](https://g
 | **Download history** | Search past downloads, locate saved files and retry failed ones |
 | **Settings** | Saved defaults for folder, quality, formats, filename template, theme and more |
 | **Dependency manager** | Check, install and update what the program needs, with confirmation first |
+
+## Supported Websites
+
+Website support comes from [yt-dlp](https://github.com/yt-dlp/yt-dlp). These are common examples:
+
+| Website | Typical content | Notes |
+|---|---|---|
+| YouTube | Videos, Shorts, playlists, subtitles | |
+| Vimeo | Videos | Some videos need sign-in |
+| Dailymotion | Videos, playlists | |
+| SoundCloud | Audio tracks, sets | |
+| Facebook | Public videos | |
+| Instagram | Public posts and reels | Often asks for sign-in |
+| X (Twitter) | Videos in public posts | |
+| Reddit | Videos in public posts | |
+| TikTok | Public videos | |
+| Twitch | Videos and clips | |
+
+See the [full list of yt-dlp supported sites](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md). A listed site can still fail when the website changes. This app has no option for cookies or login, so content that requires sign-in will not download. DRM-protected content, such as films on paid streaming services, is not supported.
+
+To check a link without downloading it, use either method. Both show the media information.
+
+**From the dashboard:**
+
+1. Run `media-downloader`.
+2. Choose **Media Information** (key `5`) and press Enter.
+3. Paste the video or playlist link and press Enter.
+
+**From the command line:**
+
+```bash
+media-downloader info "URL"
+```
+
 
 ## Requirements
 
