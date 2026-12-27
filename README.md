@@ -98,8 +98,15 @@ Clone or unpack the project, then install it:
 
 ```bash
 git clone https://github.com/ad1tyaexe/Media-Downloader.git
-cd media-downloader
+cd Media-Downloader
 pipx install .
+```
+
+Check the installation:
+
+```bash
+media-downloader --version
+media-downloader --help
 ```
 
 ### Install from a release ZIP
@@ -118,8 +125,8 @@ pipx install .
 
    ```bash
    cd ~/Downloads
-   unzip media-downloader-2.1.0.zip
-   cd media-downloader-2.1.0
+   unzip Media-Downloader-2.1.0.zip
+   cd Media-Downloader-2.1.0
    pipx install .
    ```
 
@@ -132,17 +139,10 @@ pipx install .
 
 The ZIP and folder names depend on the repository name and release tag, so use the names of the file you downloaded.
 
-Check the installation:
-
-```bash
-media-downloader --version
-media-downloader --help
-```
-
 ### Run from source
 
 ```bash
-cd media-downloader
+cd Media-Downloader
 python3 main.py          # or: python3 -m media_downloader
 ```
 
